@@ -1,0 +1,35 @@
+############################
+# Backend
+############################
+
+volunteerhub-backend/target/
+volunteerhub-backend/.idea/
+volunteerhub-backend/.env
+
+############################
+# Frontend
+############################
+
+volunteerhub-frontend/node_modules/
+volunteerhub-frontend/dist/
+volunteerhub-frontend/.env
+
+############################
+# IDE
+############################
+
+.idea/
+.vscode/
+
+############################
+# OS
+############################
+
+.DS_Store
+Thumbs.db
+
+############################
+# Logs
+############################
+
+*.log
